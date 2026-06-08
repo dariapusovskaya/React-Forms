@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import { Modal } from './components/Modal/Modal';
 import { UncontrolledForm } from './components/UncontrolledForm/UncontrolledForm';
-import { RHFForm } from './components/RHFForm/RHFForm';  // ← добавить
+import { RHFForm } from './components/RHFForm/RHFForm';
 import './App.css';
 
 function App() {
