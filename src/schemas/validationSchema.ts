@@ -26,9 +26,7 @@ export const formSchema = z.object({
         .min(1, 'Email is required')
         .refine(validateEmail, 'Invalid email format'),
 
-    gender: z.string().refine(val => ['male', 'female', 'other'].includes(val), {
-        message: 'Please select gender'
-    }),
+    gender: z.enum(['male', 'female', 'other']),
 
     terms: z.boolean()
     .refine(val => val === true, 'You must accept Terms and Conditions'),
